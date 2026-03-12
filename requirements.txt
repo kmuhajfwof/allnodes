@@ -1,0 +1,49 @@
+# =============================================================
+# Unified requirements for all sub-packs in "alll nodes"
+# Auto-merged from per-subpack requirements.txt files
+# =============================================================
+
+# --- ComfyUI-WanVideoWrapper ---
+ftfy
+accelerate>=1.2.1
+einops
+diffusers>=0.33.0
+peft>=0.17.0
+sentencepiece>=0.2.0
+protobuf
+pyloudnorm
+gguf>=0.17.1
+
+# --- ComfyUI-WanVideoWrapper/fantasyportrait + WanAnimatePreprocess ---
+onnx
+onnxruntime-gpu
+
+# --- ComfyUI-WanVideoWrapper/lynx ---
+insightface
+
+# --- comfyui-kjnodes ---
+pillow>=10.3.0
+color-matcher
+mss
+
+# --- comfyui-videohelpersuite ---
+imageio-ffmpeg
+
+# --- comfyui-teskors-utils-main ---
+tqdm
+segmentation_models_pytorch
+basicsr
+
+# --- ComfyUI-ZMG-Nodes ---
+requests>=2.31.0
+oss2>=2.18.0
+pydub>=0.25.0
+
+# --- ComfyUI-Dynamic-Lora-Scheduler ---
+matplotlib>=3.3.0
+
+# --- Shared across multiple sub-packs ---
+numpy>=1.24.0
+scipy
+opencv-python
+torch>=2.0.0
